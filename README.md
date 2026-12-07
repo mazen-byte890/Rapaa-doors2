@@ -44,3 +44,5 @@ At Rapaa Doors, we believe every great space begins with a striking entrance. We
 مبيعات، وبناء عالقات قوية مع المقاولين وشركات التطوير العقاري.
 كما يُنصح بمتابعة المبيعات والتكاليف ونتائج الحمالت التسويقية بصورة دورية لتحديد نقاط القوة والضعف واتخاذ
 قرارات تسويقية أفضل.
+
+https://drive.google.com/drive/folders/1GWxTebkS9eLJ8knMT_a55VuOz5Hiy69Q
